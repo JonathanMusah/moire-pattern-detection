@@ -1,0 +1,15 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Model weights
+*.pth
+*.pt
+
+# IDE
+.vscode/
+.idea/
